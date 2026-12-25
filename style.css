@@ -1,0 +1,4 @@
+*{box-sizing:border-box}body{margin:0;background:#fff8df;color:#4a2a12;font:17px/1.6 system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:32px 18px 60px}header{display:flex;gap:16px;align-items:center;margin-bottom:20px}
+header img{width:76px;height:76px;border-radius:18px}h1{font-size:28px;line-height:1.15;margin:0}h2{font-size:20px;margin:30px 0 6px}
+p,ul{margin:8px 0}ul{padding-left:22px}a{color:#9a3d00;overflow-wrap:anywhere}section{background:#fff;border-radius:20px;padding:8px 20px 22px;margin-top:20px}
